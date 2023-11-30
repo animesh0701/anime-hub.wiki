@@ -1,4 +1,4 @@
-# Initialising the project 
+## Initialising the project 
 
 ```cli
 PS C:\Users\anime\Documents\Dev> npm create vite@4.1.0
@@ -6,6 +6,8 @@ PS C:\Users\anime\Documents\Dev> npm create vite@4.1.0
 √ Select a framework: » React
 √ Select a variant: » TypeScript
 ```
+
+## Adding Chakra UI
 
 Installing  Chakra UI
 

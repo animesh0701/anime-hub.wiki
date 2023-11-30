@@ -15,7 +15,7 @@ Install chakra icons
 npm i @chakra-ui/icons
 ```
 
-Navbar component
+### Navbar component
 ```typescript
 import SearchBar from "./searchBar"; //component import
 
@@ -38,7 +38,7 @@ export default NavBar;
 ```
 this component also uses Chakra's responsive styling as well.
 
-SearchBar Component
+### SearchBar Component
 ```typescript
 import { Input, InputGroup, InputLeftElement } from "@chakra-ui/react";
 import { Search2Icon } from "@chakra-ui/icons"; //Chakra Ui imports
